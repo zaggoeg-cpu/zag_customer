@@ -1,4 +1,4 @@
-package com.example.zag_customer
+package com.zaggo.customer
 
 import io.flutter.embedding.android.FlutterActivity
 
